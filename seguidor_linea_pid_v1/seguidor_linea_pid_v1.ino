@@ -30,8 +30,8 @@ const uint8_t PIN_BOTON = 0;  // Boton BOOt, aqui hay que conectar un pulsador (
 const bool LINEA_NEGRA = true;  // true: línea negra sobre fondo blanco
 const unsigned long TIEMPO_CALIBRACION_MS = 5000;
 const int MUESTRAS_ADC = 4;      // promedio por sensor (reduce ruido)
-const int UMBRAL_PERDIDA = 800;  // si ningún sensor supera esto -> línea perdida
-const int RUIDO_MIN = 400;       // valores por debajo se ignoran en el cálculo
+const int UMBRAL_PERDIDA = 750;  // si ningún sensor supera esto -> línea perdida
+const int RUIDO_MIN = 500;       // valores por debajo se ignoran en el cálculo
 const int RANGO_MINIMO = 150;    // rango de calibración mínimo para confiar en un sensor
 const int CENTRO = 3500;
 
@@ -45,9 +45,9 @@ float KD = 1.20;
 const float INTEGRAL_MAX = 3000;
 
 // ----- Velocidades (0-255) -----
-const int VEL_BASE = 255;
+const int VEL_BASE = 210;
 const int VEL_MAX = 255;
-const int VEL_PERDIDA = 250;
+const int VEL_PERDIDA = 225;
 
 // ----- Lazo de control -----
 const unsigned long PERIODO_PID_US = 5000;  // 5 ms = 200 Hz
